@@ -308,6 +308,47 @@ export default function Landing() {
         </div>
       </section>
 
+      {/* About the Creator Section */}
+      <section className="py-12 px-4">
+        <div className="max-w-5xl mx-auto">
+          <div className="glass-card p-8 md:p-10 rounded-[28px] border border-surface-200 dark:border-surface-800 shadow-sm relative overflow-hidden">
+            <div className="absolute -top-24 -left-24 w-48 h-48 rounded-full bg-primary-500/5 dark:bg-primary-500/10 blur-3xl pointer-events-none" />
+            <div className="absolute -bottom-24 -right-24 w-48 h-48 rounded-full bg-purple-500/5 dark:bg-purple-500/10 blur-3xl pointer-events-none" />
+            
+            <div className="grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
+              {/* Creator details card */}
+              <div className="md:col-span-5 flex flex-col items-center md:items-start text-center md:text-left md:border-r md:border-surface-200 md:dark:border-surface-800 md:pr-8">
+                <span className="text-[10px] font-black uppercase tracking-[0.2em] text-primary-500 dark:text-secondary-400 block mb-2">About the Creator</span>
+                <h3 className="text-2xl font-black text-surface-900 dark:text-white leading-tight">Rubahan P</h3>
+                <p className="text-sm font-semibold text-primary-600 dark:text-primary-400 mt-1">B.E. Electronics & Communication Engineering</p>
+                <p className="text-xs text-surface-500 dark:text-surface-400 mt-0.5 font-medium">V.S.B Engineering College</p>
+                <p className="text-[11px] text-surface-400 dark:text-surface-500 font-bold mt-1">Palani, Tamil Nadu</p>
+                
+                <div className="mt-6 pt-4 border-t border-surface-150 dark:border-surface-850 w-full flex flex-col items-center md:items-start">
+                  <p className="text-[10px] font-black text-gradient-gold uppercase tracking-widest leading-none mb-1.5 font-mono">Mission</p>
+                  <p className="text-xs italic text-surface-500 dark:text-surface-300 font-semibold leading-relaxed">
+                    "Building the Future of Educational Intelligence."
+                  </p>
+                </div>
+              </div>
+              
+              {/* Initiative Description */}
+              <div className="md:col-span-7 space-y-4">
+                <p className="text-sm text-surface-600 dark:text-white/80 leading-relaxed font-semibold">
+                  CampusConnect is an independent educational technology initiative designed and developed by Rubahan P.
+                </p>
+                <p className="text-sm text-surface-500 dark:text-white/70 leading-relaxed font-medium">
+                  As an Electronics and Communication Engineering student at V.S.B Engineering College, the vision behind CampusConnect is to transform traditional campus management systems into intelligent, student-centric digital experiences.
+                </p>
+                <p className="text-sm text-surface-500 dark:text-white/70 leading-relaxed font-medium">
+                  By combining modern SaaS design principles, educational intelligence, analytics, and AI-powered insights, CampusConnect aims to become the digital brain of modern campuses.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Footer */}
       <footer className="py-8 px-4 border-t border-surface-200 dark:border-surface-800">
         <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4">
